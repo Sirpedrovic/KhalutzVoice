@@ -2,7 +2,7 @@
 
 Texto, voz, arquivos, música e compartilhamento de tela para Windows.
 
-[Baixar instalador 0.4.2](https://github.com/Sirpedrovic/KhalutzVoice/releases/download/v0.4.2/KhalutzVoice-Setup-0.4.2.exe) · [Versão portátil e notas](https://github.com/Sirpedrovic/KhalutzVoice/releases/tag/v0.4.2)
+[Baixar instalador 0.4.6](https://github.com/Sirpedrovic/KhalutzVoice/releases/download/v0.4.6/KhalutzVoice-Setup-0.4.6.exe) · [Versão portátil e notas](https://github.com/Sirpedrovic/KhalutzVoice/releases/latest)
 
 O primeiro ingresso exige o kit privado do seu grupo. As atualizações preservam o acesso e os dados locais.
 
